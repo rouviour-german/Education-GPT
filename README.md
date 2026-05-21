@@ -261,6 +261,10 @@ MIT License — use it, fork it, build on it. Just don't claim you invented it.
 
 ---
 
+---
+
+---
+
 ## Author & Contact
 
 - **GitHub:** [@rouviour-german](https://github.com/rouviour-german)
